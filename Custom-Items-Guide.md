@@ -9,6 +9,6 @@ The asset bundles and assemblies are placed in a folder within the `Wobbly Life/
 
 # Creating the project
 
-To create custom items you need a unity project using version [2020.3.44f1](unityhub://2020.3.44f1/7f159b6136da) and [ThunderKit](https://github.com/PassivePicasso/ThunderKit).
+To create custom items you need a unity project using version [2020.3.44f1](unityhub://2020.3.44f1/7f159b6136da) and [ThunderKit](https://github.com/PassivePicasso/ThunderKit). Set the project up as said in the ThunderKit ReadMe
 
 # Creating the 

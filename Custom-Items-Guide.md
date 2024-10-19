@@ -16,7 +16,7 @@ To create custom items you need a unity project using version [2020.3.44f1](unit
 
 1. Create a prefab of your Item (make sure all assets are added to your manifest or just the folder with all assets)
 2. Add a Custom Item component and fill out the information including a GUID for the asset id (generate it using some website such as [this one](https://guidgenerator.com/))
-3. If your Item has a rigidbody component add the Hawk Transform Sync component to make sure it works in multiplayer.
+3. If your Item has a rigidbody component add the World Dynamic Object component.
 4. Build your asset bundle and assembly
 
 # Getting it in game

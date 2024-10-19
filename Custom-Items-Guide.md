@@ -3,6 +3,7 @@
 Custom items are game objects you can create yourself in unity and then spawn in game.
 They work by creating your objects and then exporting them in asset bundles.
 The asset bundles and assemblies are placed in a folder within the `Wobbly Life/CustomItems/` folder along side a `data.json` file.
+You can have as many items in one asset bundle as you want.
 
 > [!NOTE]
 > Assemblies are only needed when custom scripts are made.

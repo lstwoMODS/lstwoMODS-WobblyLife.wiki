@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Custom Items **DON'T** have to be **props**. They can be **ANY Game Objects** you want.
+
 # Introduction
 
 **Custom Items** are game objects you can create yourself in unity and then spawn in game.

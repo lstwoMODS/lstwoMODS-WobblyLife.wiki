@@ -43,8 +43,8 @@ The installer can be found at https://github.com/lstwoSTUDIOS/lstwoMODSInstaller
 2. In there create a new `data.json` file and add this:
 ```json
 {
-    "name": "<Your Custom Item Pack name>"
-    "author": "<Your name (optional)>"
+    "name": "<Your Custom Item Pack name>",
+    "author": "<Your name (optional)>",
     "assetPaths": [
         "<Asset bundle file name>"
     ],

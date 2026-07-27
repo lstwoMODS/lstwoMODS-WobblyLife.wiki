@@ -26,18 +26,6 @@ To create **Custom Items** you need a unity project using version [2020.3.44f1](
 
 ## Getting it in game
 
-### Using the lstwoMODS installer
-
-The installer can be found at https://github.com/lstwoSTUDIOS/lstwoMODSInstaller
-
-1. Head to the **Custom Item Manager** tab
-2. Create a new **Custom Item Pack** and type the info on the right side
-3. Add your **Asset Bundles** and **Assemblies** you built in the previous section
-4. Save and open **Wobbly Life**
-5. If you want to publish it, click **Save and Export** and upload the .zip file on [my discord server](https://discord.gg/cKWcxccQXU)
-
-### Manually
-
 1. In your `Wobbly Life/CustomItems/` folder create a new folder with any name.
 3. Add your assembly and asset bundle
 2. In there create a new `data.json` file and add this:
@@ -60,16 +48,6 @@ The installer can be found at https://github.com/lstwoSTUDIOS/lstwoMODSInstaller
 > [!WARNING]
 > Custom Items can run basically any code so be careful with where you download them from. You can download ones from my [discord server](https://discord.gg/cKWcxccQXU) in the [Custom Items forum channel](https://discord.com/channels/1289197723517587527/1296945519012089917)! Posts with the `✅Verified` tag are verified by me to be safe
 
-## Using the lstwoMODS installer
-
-The installer can be found at https://github.com/lstwoSTUDIOS/lstwoMODSInstaller
-
-1. Head to the Custom Item installer tab
-2. Drag and Drop the Custom Item zip file or click the area and select your zip file there
-3. Wait until it finishes
-4. Open Wobbly Life
-
-## Manually
 **1. Get the item folder**
 
 If the item was uploaded as a zip file extract it and make sure there is no subfolder in between the extracted folder and the `data.json` file. If so use the folder that **directly** contains the `data.json` file!
